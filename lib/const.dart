@@ -1,0 +1,1 @@
+const avatar1="https://cdn-icons-png.freepik.com/512/11696/11696180.png";
